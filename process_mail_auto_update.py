@@ -9,8 +9,8 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from sales_system.config import APP_STATE_DIR, PROJECT_ROOT
-from sales_system.process_mail_inbox import process_mail_inbox
+from config import APP_STATE_DIR, PROJECT_ROOT
+from process_mail_inbox import process_mail_inbox
 
 LOG_PATH = APP_STATE_DIR / "mail_auto_update.log"
 RUN_DAILY = PROJECT_ROOT / "sales_system" / "run_daily.py"

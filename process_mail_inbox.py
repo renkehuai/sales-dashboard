@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
 
-from sales_system.config import DAILY_DIR, MAIL_ARCHIVE_DIR, MAIL_INBOX_DIR, REFERENCE_DIR
+from config import DAILY_DIR, MAIL_ARCHIVE_DIR, MAIL_INBOX_DIR, REFERENCE_DIR
 
 SUPPORTED_SUFFIXES = {".xlsx", ".xls", ".csv"}
 SALES_KEYWORDS = ("销售结算明细查询",)

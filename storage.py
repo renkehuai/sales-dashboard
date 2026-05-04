@@ -5,7 +5,7 @@ import sqlite3
 from contextlib import contextmanager
 from pathlib import Path
 
-from sales_system.config import (
+from config import (
     ANALYSIS_XLSX,
     APP_STATE_DIR,
     DASHBOARD_HTML,

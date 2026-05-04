@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from sales_system.config import (
+from config import (
     ANALYSIS_XLSX,
     ARCHIVE_DIR,
     DAILY_DIR,
@@ -27,7 +27,7 @@ from sales_system.config import (
     UPDATE_LOG_CSV,
     USE_COLS,
 )
-from sales_system.storage import get_conn, init_db
+from storage import get_conn, init_db
 
 
 OPENPYXL_DEFAULT_STYLE_WARNING = "Workbook contains no default style"
