@@ -16,9 +16,9 @@ ROOT = Path(__file__).resolve().parent.parent
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from sales_system.config import DB_PATH, DETAIL_TABLE, MART_DASHBOARD_TABLE, SUMMARY_MD, TARGET_DIR  # noqa: E402
-from sales_system.pipeline import refresh_dashboard_mart  # noqa: E402
-from sales_system.storage import migrate_legacy_outputs  # noqa: E402
+from config import DB_PATH, DETAIL_TABLE, MART_DASHBOARD_TABLE, SUMMARY_MD, TARGET_DIR  # noqa: E402
+from pipeline import refresh_dashboard_mart  # noqa: E402
+from storage import migrate_legacy_outputs  # noqa: E402
 
 
 st.set_page_config(page_title="销售分析看板", page_icon=":bar_chart:", layout="wide", initial_sidebar_state="expanded")
